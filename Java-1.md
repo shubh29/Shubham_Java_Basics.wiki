@@ -1,0 +1,1 @@
+Contains The class HelloWorld. With the creation of this simple example I learnt that nothing cannot be outside the class. Also I learnt how to add line numbers in IDE: windows>preferences>general>Editor>Text editor>Show line number!- Thats it.
