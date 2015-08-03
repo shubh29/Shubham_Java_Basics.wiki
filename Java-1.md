@@ -1,1 +1,3 @@
 Contains The class HelloWorld. With the creation of this simple example I learnt that nothing cannot be outside the class. Also I learnt how to add line numbers in IDE: windows>preferences>general>Editor>Text editor>Show line number!- Thats it.
+The first thing inside a class is method. Method is kind of a recipe for how you want to write your program.
+The very first thing a computer does when running a java program is it looks for a method called main and if it doesn't find the main method it has no idea where to start!
